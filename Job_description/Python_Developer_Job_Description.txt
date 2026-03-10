@@ -1,0 +1,37 @@
+PYTHON DEVELOPER – JOB DESCRIPTION
+
+Job Title: Python Developer
+Location: India (Remote / Hybrid / On-site)
+Experience: 0–5 Years(Fresher)
+Employment Type: Full-Time
+
+JOB SUMMARY
+We are looking for a skilled Python Developer to design, develop, and maintain Python-based applications. The candidate should have experience in automation, data processing, web scraping, and backend development. Strong problem-solving skills and the ability to work on real-world projects are required.
+
+KEY RESPONSIBILITIES
+- Develop, test, and maintain Python applications
+- Write clean, efficient, and reusable Python code
+- Build automation scripts and tools using Python
+- Perform web scraping and data extraction using Selenium and Beautiful-Soup
+- Work with databases such as MySQL or PostgreSQL
+- Process and analyze data using Pandas and NumPy
+- Debug, optimize, and enhance existing code
+- Collaborate with team members to implement technical solutions
+- Maintain proper code documentation
+
+REQUIRED SKILLS
+- Strong knowledge of Python (Core and OOP concepts)
+- Experience with Selenium and Beautiful-Soup
+- Good understanding of SQL and relational databases
+- Hands-on experience with Pandas and NumPy
+- Familiarity with Git version control
+- Basic knowledge of APIs and REST concepts
+- Good analytical and debugging skills
+
+
+EDUCATIONAL QUALIFICATION
+- Bachelor’s degree in Computer Science, IT, or Engineering
+  OR equivalent practical experience
+
+KEYWORDS (ATS FRIENDLY)
+Python Developer, Automation, Web Scraping, Selenium, Beautiful-Soup, Pandas, NumPy, SQL, Flask, REST API, Backend Developer
